@@ -1,0 +1,19 @@
+#!/bin/zsh
+
+set -u
+
+contents_dir="${0:A:h:h}"
+python_home="$contents_dir/Frameworks/Python3.framework/Versions/3.9"
+resources_dir="$contents_dir/Resources"
+log_dir="$HOME/Library/Logs"
+
+mkdir -p "$log_dir"
+export PYTHONHOME="$python_home"
+export PYTHONPATH="$resources_dir/site-packages"
+
+while true; do
+    "$python_home/bin/python3" "$resources_dir/peripage_bridge.py" \
+        >>"$log_dir/peripage-bridge.stdout.log" \
+        2>>"$log_dir/peripage-bridge.stderr.log"
+    sleep 5
+done
