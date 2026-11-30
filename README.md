@@ -2,6 +2,10 @@
 
 Este projeto gera um instalador único para adicionar a impressora **PeriPage_A4** ao painel de impressão do macOS e encaminhar os trabalhos para uma PeriPage A40 pareada por Bluetooth clássico.
 
+## Download
+
+[Baixar o instalador PeriPage A40 Bluetooth v1.0.0](https://github.com/e4labs-bcm/peripage-a40-bluetooth-macos/releases/download/v1.0.0/PeriPage-A40-Bluetooth-Installer.pkg)
+
 ## O instalador inclui
 
 - Driver oficial PeriPage A40 e PPD.
